@@ -7,6 +7,7 @@
 ※1　jp.iface.example（固定値）
 
 ※2　java標準ライブラリ：java
+
      Apache Software Foundationのライブラリ：asf
 
 ※3　サンプルとなるライブラリのパッケージの最下層を指定
